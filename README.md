@@ -5,3 +5,4 @@ Document scanner usage
 There is no spoon
 
 but there is a fork
+wersja janka
